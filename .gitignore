@@ -1,0 +1,20 @@
+# Dependências
+node_modules/
+
+# Banco SQLite
+*.sqlite
+*.db
+
+# Variáveis de ambiente
+.env
+
+# Logs
+logs
+*.log
+
+# Build React
+dist/
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
